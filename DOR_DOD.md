@@ -1,9 +1,9 @@
-#DoR
-story is clear
-acceptance criteria defined 
-stakeholder identified
+# DoR
+- story is clear
+- acceptance criteria defined 
+- stakeholder identified
 
-#DoD
-story implemented 
-tested
-documenmted
+# DoD
+- story implemented 
+- tested
+- documenmted
